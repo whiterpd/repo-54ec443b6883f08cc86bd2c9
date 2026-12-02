@@ -1,0 +1,11 @@
+START modules 2026-12-01T23:35:49+00:00
+START modules 2026-12-01T23:36:01+00:00
+DONE modules 2026-12-02T00:34:04+00:00 status=0 bytes=8798
+START functions 2026-12-02T00:34:04+00:00
+DONE functions 2026-12-02T00:34:04+00:00 status=0 bytes=18364596
+START strings 2026-12-02T00:34:04+00:00
+DONE strings 2026-12-02T00:34:05+00:00 status=0 bytes=17337649
+START cjs-modules 2026-12-02T00:34:05+00:00
+DONE cjs-modules 2026-12-02T00:34:05+00:00 status=0 bytes=3
+START function-sources 2026-12-02T00:34:05+00:00
+DONE function-sources 2026-12-02T00:34:05+00:00 status=0 bytes=247508

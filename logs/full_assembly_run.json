@@ -1,0 +1,73 @@
+{
+  "started_utc": "2026-12-02T02:17:13.238933+00:00",
+  "command": [
+    "/home/ubuntu/tools/hermes-decomp-v0.2.4/extracted/hermes-decomp",
+    "decompile",
+    "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc",
+    "--assembly",
+    "-o",
+    "/home/ubuntu/HERMES_COMPLETE_RECOVERY/assembly/decompiled_with_offsets.js",
+    "--log",
+    "info"
+  ],
+  "input_sha256": "7c441b9aa2b0f8084754c4dcd267bec676f5dcef644ea4e53a4624275541c765",
+  "binary_sha256": "168bba2e91943054baaaeb8c5bfb3addfbbe6ca9f75889432245a9e7f61bd706",
+  "cache_sha256_before": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18",
+  "cache_size_before": 503732515,
+  "cgroup_soft_guard_bytes": 5153960755,
+  "guard_triggered": true,
+  "finished_utc": "2026-12-02T02:20:15.983186+00:00",
+  "elapsed_seconds": 182.25,
+  "exit_code": -15,
+  "peak_process_rss_kib": 3852616,
+  "peak_cgroup_current_bytes": 5165871104,
+  "progress_samples": [
+    {
+      "elapsed_seconds": 0.0,
+      "rss_kib": 320,
+      "cgroup_current_bytes": 1522655232,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 30.05,
+      "rss_kib": 2845004,
+      "cgroup_current_bytes": 4130471936,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 60.1,
+      "rss_kib": 2847864,
+      "cgroup_current_bytes": 4134256640,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 90.15,
+      "rss_kib": 2881044,
+      "cgroup_current_bytes": 4176191488,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 120.19,
+      "rss_kib": 3133820,
+      "cgroup_current_bytes": 4430061568,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 150.24,
+      "rss_kib": 3177668,
+      "cgroup_current_bytes": 4472877056,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 180.28,
+      "rss_kib": 3450160,
+      "cgroup_current_bytes": 4752732160,
+      "output_bytes": 0
+    }
+  ],
+  "output_bytes": 0,
+  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_bytes": 485,
+  "cache_sha256_after": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18",
+  "cache_size_after": 503732515
+}

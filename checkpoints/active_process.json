@@ -1,0 +1,116 @@
+{
+  "checkpoint_utc": "2026-12-02T00:35:06.628185+00:00",
+  "campaign_state": "metadata baseline completed successfully; no recovery process currently running",
+  "active_process": {
+    "status": "completed",
+    "command": "hermes-decomp modules INPUT --limit 30 --json, followed by table dumps for functions, strings, cjs-modules and function-sources",
+    "exit_code": 0,
+    "elapsed_observed": "approximately 58 minutes for module enumeration (estimated from observed process elapsed times and completion timestamp)",
+    "last_observed_process_rss_kib": 4966704,
+    "cgroup_peak_bytes": 6814969856
+  },
+  "current_function": null,
+  "current_module": null,
+  "checkpoint_or_progress_file": null,
+  "newly_recovered_function_output_count": 0,
+  "existing_469_recovered_functions": "not found in this workspace during prior inventory; none overwritten or deleted",
+  "cache_files": [
+    "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc.hdcache"
+  ],
+  "existing_files": [
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/decompile_help.txt",
+      "size_bytes": 3554,
+      "sha256": "34797c8932a1c0ae3abd092e29f569c90fe3c710c5b91f8bfc586e04087c34c9"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/modules_help.txt",
+      "size_bytes": 1201,
+      "sha256": "498a01038a3de2408f5a3a83c2e33a183f545583c35848b9f7a6a7d4478339de"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/dump_help.txt",
+      "size_bytes": 1460,
+      "sha256": "0299ca269f23adebfd8175736ce8b4631adfda85df874c90de31c096dcd4fb80"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/info.txt",
+      "size_bytes": 248,
+      "sha256": "973c254d42b4615a9bce5895797e578a09340198212fd94dc265fff6a08f363d"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/modules.json",
+      "size_bytes": 8798,
+      "sha256": "54770ad2499462b35c2a7b13155ee24c4bbf14eb8467cec9d037277be235edc7"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/functions.json",
+      "size_bytes": 18364596,
+      "sha256": "197a340822c39eb8468aa5c3d9df16b85d6995b82748fd73d23e468a59e61525"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/strings.json",
+      "size_bytes": 17337649,
+      "sha256": "3cad5bcae7a20450b8ec08d2df279a80b7429a0864630e0608608d5949c255e8"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/cjs-modules.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/metadata/function-sources.json",
+      "size_bytes": 247508,
+      "sha256": "1e2d13db804cf12c578348e64de15952f2ca0acc95a2efe0214dcc3d3c8c2346"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/logs/metadata_commands.log",
+      "size_bytes": 572,
+      "sha256": "c6c6aab00d1d6134b4e63204f895fc61f833c56ef09889a304ab73ad361579dc"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/logs/modules.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/logs/functions.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/logs/strings.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/logs/cjs-modules.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/logs/function-sources.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc",
+      "size_bytes": 46642880,
+      "sha256": "7c441b9aa2b0f8084754c4dcd267bec676f5dcef644ea4e53a4624275541c765"
+    },
+    {
+      "path": "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc.hdcache",
+      "size_bytes": 503732515,
+      "sha256": null
+    }
+  ],
+  "cgroup_memory": {
+    "memory.max": "max",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "note": "No source-recovery function outputs were produced in this phase; prior 469-function artifact set was not present in the inspected workspace.",
+  "modules_json_records": null,
+  "cache_sizes_bytes": {
+    "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc.hdcache": 503732515
+  }
+}

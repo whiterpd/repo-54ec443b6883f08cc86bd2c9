@@ -1,0 +1,67 @@
+{
+  "generated_utc": "2026-12-02T02:23:56.056488+00:00",
+  "status": "module-level full-bundle decompilation and audit complete; function-ID attribution remains partial",
+  "hbc_version": "98",
+  "hbc_size_bytes": 46642880,
+  "hbc_sha256": "7c441b9aa2b0f8084754c4dcd267bec676f5dcef644ea4e53a4624275541c765",
+  "cache_size_bytes": 503732515,
+  "cache_sha256": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18",
+  "apk_sha256_unchanged": "61b7a5d154e912ca853c7a6d872408e28ca4ba4d243ba8aeb5fa8826af02e853",
+  "apk_included_in_package": false,
+  "decompiler_binary_sha256": "168bba2e91943054baaaeb8c5bfb3addfbbe6ca9f75889432245a9e7f61bd706",
+  "official_release_archive_sha256": "09d70f25ae159a815c71d6ab29e0779af94b194606a7917c8a74485698298b45",
+  "full_render": {
+    "exit_code": 0,
+    "elapsed_seconds": 199.187,
+    "source_bytes": 137986771,
+    "source_sha256": "3c9334790f4ce5daca5ba9d5386f7a9f8f7d924e4c240b824facb0e5812757b8",
+    "peak_process_rss_kib": 2866500,
+    "peak_cgroup_current_bytes": 4437372928
+  },
+  "module_validation": {
+    "expected_module_count": 20233,
+    "rendered_module_marker_count": 20233,
+    "unique_rendered_module_ids": 20233,
+    "duplicate_module_markers": 0,
+    "missing_module_ids": [],
+    "syntax_valid_modules": 20226,
+    "syntax_invalid_modules": 7,
+    "syntax_valid_percentage": 99.96540305441606,
+    "exact_placeholder_body_count": 0,
+    "ast_function_node_count": 138252,
+    "hbc_function_inventory_count": 142021
+  },
+  "function_validation": {
+    "inventory_entries": 142021,
+    "individually_mcp_sample_syntax_valid": 100,
+    "module_root_associated_body_not_isolated": 20188,
+    "not_individually_attributed": 121733
+  },
+  "deep_repair": {
+    "guard_triggered": true,
+    "elapsed_seconds": 3486.172,
+    "exit_code": -15,
+    "output_bytes": 0,
+    "peak_cgroup_current_bytes": 5169127424,
+    "cache_sha256_after": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+  },
+  "targeted_default_rerender": {
+    "exit_code": 0,
+    "elapsed_seconds": 9.231,
+    "modules_byte_identical": 7,
+    "syntax_valid_after_rerender": 0,
+    "cache_sha256_after": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+  },
+  "full_assembly_attempt": {
+    "guard_triggered": true,
+    "elapsed_seconds": 182.25,
+    "exit_code": -15,
+    "output_bytes": 0,
+    "peak_cgroup_current_bytes": 5165871104,
+    "cache_sha256_after": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+  },
+  "closure_relationship_graph": "not reconstructed; see audit/closure_relationship_graph.json",
+  "module_dependency_graph": "audit/module_dependency_graph.json",
+  "package_archive": "HERMES_ONLY_VALIDATED.zip",
+  "package_scope": "recovery source, audits, benchmarks, logs, HBC/cache, metadata, and pinned tool artifacts; excludes original APK"
+}

@@ -1,0 +1,706 @@
+{
+  "initialize": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "protocolVersion": "2024-11-05",
+      "capabilities": {
+        "tools": {}
+      },
+      "serverInfo": {
+        "name": "rmcp",
+        "version": "2.1.0"
+      },
+      "instructions": "Hermes bytecode decompiler for React Native apps (HBC 40 to 99). Load a .hbc file with load_file, then use the decompile, disassemble, xref and module tools to analyze. Use decompile_function for quick single function output, or decompile_function_full and decompile_module for full quality analysis with IPA naming and ESM imports and exports. For structural inspection use dump_table (kinds cjs-modules, regexp, obj-shapes, function-sources, string-kinds, sections, big-int, array-buffer), callgraph (caller to callee edges, optional DOT), and function_info (per function metadata banner)."
+    }
+  },
+  "tools": {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "tools": [
+        {
+          "name": "callgraph",
+          "description": "Build the bundle call graph as caller to callee edges. Optionally restrict to the subgraph reachable from a function up to a depth, or emit Graphviz DOT.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "depth": {
+                "default": 2,
+                "description": "Max hops from function_id (default: 3)",
+                "format": "uint",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "dot": {
+                "default": false,
+                "description": "Emit Graphviz DOT instead of a text edge listing (default: false)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Restrict to the subgraph reachable from this function ID",
+                "format": "uint32",
+                "minimum": 0,
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "name": "closures",
+          "description": "Analyze closure variable slots for a function. Shows what parent variables are captured via the environment chain.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "deep": {
+                "default": false,
+                "description": "Deep naming mode (slower, more names recovered)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "create_hbc",
+          "description": "Create a minimal valid .hbc from scratch and write it. Legacy layout for version 96 and lower, modern layout for version 97 and newer.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "output_path": {
+                "description": "Path to write the new minimal .hbc",
+                "type": "string"
+              },
+              "version": {
+                "description": "HBC bytecode version (legacy layout, <= 96)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "version",
+              "output_path"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "dead_code",
+          "description": "Analyze dead code in the bundle. Returns unreachable functions not called from any Metro module entry point.",
+          "inputSchema": {
+            "properties": {},
+            "type": "object"
+          }
+        },
+        {
+          "name": "debug_info",
+          "description": "Show debug info (source locations, variable names, scope chain) for a function, if available in the bytecode.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "deep": {
+                "default": false,
+                "description": "Deep naming mode (slower, more names recovered)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "decompile_all",
+          "description": "Decompile the bundle with the full pipeline (IPA, closures, ESM), grouped by Metro module. Filtered and bounded: select modules with modules (id ranges), module_name / exclude_module_name (globs) or from_module + module_depth (dependency subtree), and cap the output with max_chars (default 2000000). Output above the cap is cut at a line boundary and a second block reports truncated, total_chars and kept_chars. Without a filter, orphan functions are included.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "deep": {
+                "default": false,
+                "description": "Deep naming mode (slower, more names recovered)",
+                "type": "boolean"
+              },
+              "exclude_module_name": {
+                "description": "Comma separated module name globs to exclude, like \"react*,lodash*\"",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "from_module": {
+                "description": "Emit only the dependency subtree rooted at this Metro module id",
+                "format": "uint32",
+                "minimum": 0,
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "max_chars": {
+                "default": 2000000,
+                "description": "Maximum characters returned (default: 2000000). Longer output is cut at a line boundary and flagged as truncated",
+                "format": "uint",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "module_depth": {
+                "default": 3,
+                "description": "Max depth of the from_module subtree, 0 is the root only (default: 3)",
+                "format": "uint",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "module_name": {
+                "description": "Comma separated module name globs to include, like \"Login*,Auth*\" (case insensitive, * is a wildcard)",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "modules": {
+                "description": "Metro module id ranges or list to include, like \"100-150,200\" (mirrors the CLI --modules flag)",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "name": "decompile_function",
+          "description": "Decompile a function to JavaScript in light mode, fast and for one function. For full quality with IPA naming, closures and ESM, use decompile_function_full.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "assembly": {
+                "default": false,
+                "description": "Assembly mode: emit absolute file offsets (Binary Ninja style)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "propagate": {
+                "default": true,
+                "description": "Apply constant/copy propagation (default: true)",
+                "type": "boolean"
+              },
+              "recover_structures": {
+                "default": true,
+                "description": "Recover control flow structures: if/while/for (default: true)",
+                "type": "boolean"
+              },
+              "resolve_closures": {
+                "default": false,
+                "description": "Use closure context for cross function variable resolution",
+                "type": "boolean"
+              },
+              "show_offsets": {
+                "default": false,
+                "description": "Include bytecode offsets as comments",
+                "type": "boolean"
+              },
+              "simplify": {
+                "default": true,
+                "description": "Apply expression simplification (default: true)",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "decompile_function_full",
+          "description": "Decompile a function with the full pipeline (IPA naming, closures, ESM imports/exports, async detection). Higher quality but builds the full pipeline on first use.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "deep": {
+                "default": false,
+                "description": "Deep naming mode (slower, more names recovered)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "decompile_module",
+          "description": "Decompile a Metro module with full analysis (IPA, closures, ESM imports/exports). Builds the full pipeline on first use.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "module_id": {
+                "description": "Metro module ID",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "module_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "disassemble",
+          "description": "Disassemble a function to raw Hermes bytecode instructions.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "show_offsets": {
+                "default": false,
+                "description": "Show bytecode offsets",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "dump",
+          "description": "Dump strings, function headers, or identifiers from the HBC file. Useful for finding API keys, endpoints, secrets.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "kind": {
+                "default": "strings",
+                "description": "What to dump: 'strings', 'functions', 'identifiers', or 'all'",
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "name": "dump_table",
+          "description": "Dump a structural table from the HBC file. Table kinds are cjs-modules, regexp, obj-shapes, function-sources, string-kinds, sections, big-int, array-buffer. Set json=true for machine readable output.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "json": {
+                "default": false,
+                "description": "Return the table as JSON instead of text (default: false)",
+                "type": "boolean"
+              },
+              "kind": {
+                "description": "Table to dump: cjs-modules, regexp, obj-shapes, function-sources, string-kinds, sections, big-int, array-buffer",
+                "type": "string"
+              }
+            },
+            "required": [
+              "kind"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "emit_hasm",
+          "description": "Emit HASM (our Hermes assembly dialect) for one function. It round trips with the assemble and patch function path.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "deep": {
+                "default": false,
+                "description": "Deep naming mode (slower, more names recovered)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "file_info",
+          "description": "Get file header info: version, function count, string count, file path.",
+          "inputSchema": {
+            "properties": {},
+            "type": "object"
+          }
+        },
+        {
+          "name": "frida_hooks",
+          "description": "Generate Frida hooks for a Metro module's exports. Writes before.js / after.js / agent.js / run.sh to output_dir.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "exports": {
+                "description": "Comma separated export names to hook. Default is all known exports",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "module_id": {
+                "description": "Metro module id whose exports to hook",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "output_dir": {
+                "description": "Output directory for before.js / after.js / agent.js / run.sh",
+                "type": "string"
+              }
+            },
+            "required": [
+              "module_id",
+              "output_dir"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "function_info",
+          "description": "Get a one line metadata banner for a function. It reports id, name, param count, frame size, register counts, bytecode size, offset, flags and exception handler count.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "deep": {
+                "default": false,
+                "description": "Deep naming mode (slower, more names recovered)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "get_ir_json",
+          "description": "Get structured JSON IR of a function. Useful for programmatic analysis.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "deep": {
+                "default": false,
+                "description": "Deep naming mode (slower, more names recovered)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "graphviz",
+          "description": "Generate Graphviz DOT representation of a function's control flow graph. Paste output into graphviz.org to visualize.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "deep": {
+                "default": false,
+                "description": "Deep naming mode (slower, more names recovered)",
+                "type": "boolean"
+              },
+              "function_id": {
+                "description": "Function ID (0-based index)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "function_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "inject_stub",
+          "description": "Inject a stub at a function entry and write a new .hbc. kind='nop' is a runtime no op, kind='log' prints the function name on entry.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "function_id": {
+                "description": "Function id to inject into",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "kind": {
+                "description": "Stub kind. 'nop' is a runtime no op, 'log' prints the function name on entry",
+                "type": "string"
+              },
+              "output_path": {
+                "description": "Path to write the patched .hbc",
+                "type": "string"
+              }
+            },
+            "required": [
+              "function_id",
+              "kind",
+              "output_path"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "list_modules",
+          "description": "List all Metro modules in the React Native bundle.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "limit": {
+                "description": "Maximum number of modules to return",
+                "format": "uint",
+                "minimum": 0,
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "name": "list_versions",
+          "description": "List supported Hermes bytecode versions (HBC 40 to 99).",
+          "inputSchema": {
+            "properties": {},
+            "type": "object"
+          }
+        },
+        {
+          "name": "load_file",
+          "description": "Load a Hermes bytecode (.hbc) file for analysis. Must be called before any other tool.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "path": {
+                "description": "Absolute path to the .hbc file",
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "module_deps",
+          "description": "Show dependency tree for a Metro module.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "depth": {
+                "default": 2,
+                "description": "Dependency tree depth (default: 2)",
+                "format": "uint",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "module_id": {
+                "description": "Metro module ID",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "module_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "module_exports",
+          "description": "List exports of a Metro module (exported names and their function IDs).",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "module_id": {
+                "description": "Metro module ID",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "module_id"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "patch_function",
+          "description": "Assemble a function body from HASM text and write a new .hbc. HASM is our disasm dialect (see emit_hasm). A same size body patches in place. Both legacy and modern (v97 plus) files also support growing or shrinking the body.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "function_id": {
+                "description": "Function id whose body to replace",
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "hasm": {
+                "description": "HASM assembly text (our disasm dialect, as produced by emit_hasm)",
+                "type": "string"
+              },
+              "output_path": {
+                "description": "Path to write the patched .hbc",
+                "type": "string"
+              }
+            },
+            "required": [
+              "function_id",
+              "hasm",
+              "output_path"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "patch_string",
+          "description": "Patch a string table entry and write a new .hbc. A same length value patches in place. A different length rebuilds the string table. Works on legacy and modern (v97 plus) files, including identifiers and UTF-16 strings. Provide id or old_value.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "id": {
+                "description": "String table id to patch (use this or old_value)",
+                "format": "uint32",
+                "minimum": 0,
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "new_value": {
+                "description": "New string value. A same length value patches in place. A different length rebuilds the string table on legacy and modern files",
+                "type": "string"
+              },
+              "old_value": {
+                "description": "Existing string value to replace (use this or id)",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "output_path": {
+                "description": "Path to write the patched .hbc",
+                "type": "string"
+              }
+            },
+            "required": [
+              "new_value",
+              "output_path"
+            ],
+            "type": "object"
+          }
+        },
+        {
+          "name": "secrets",
+          "description": "Scan the string table for likely secrets (AWS keys, JWTs, tokens, URLs, private keys).",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "show_full": {
+                "default": false,
+                "description": "Show full secret values instead of redacting the middle (default: false)",
+                "type": "boolean"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "name": "xref_search",
+          "description": "Search for cross references to a string or function ID in the bytecode.",
+          "inputSchema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "kind": {
+                "default": "string",
+                "description": "Type of query: 'string' or 'function' (default: 'string')",
+                "type": "string"
+              },
+              "query": {
+                "description": "String to search for in the bytecode",
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "type": "object"
+          }
+        }
+      ]
+    }
+  },
+  "stderr": ""
+}

@@ -1,0 +1,115 @@
+{
+  "files": [
+    {
+      "path": "provenance/input_manifest.json",
+      "size_bytes": 623,
+      "sha256": "1cf43e6d96418b8e7cee64cabbed713effbedcbe3f7a08e2c2d23e7f71e4336f"
+    },
+    {
+      "path": "provenance/input/discord-index.android.bundle.hbc",
+      "size_bytes": 46642880,
+      "sha256": "7c441b9aa2b0f8084754c4dcd267bec676f5dcef644ea4e53a4624275541c765"
+    },
+    {
+      "path": "provenance/input/discord-index.android.bundle.hbc.hdcache",
+      "size_bytes": 503732515,
+      "sha256": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+    },
+    {
+      "path": "provenance/metadata/decompile_help.txt",
+      "size_bytes": 3554,
+      "sha256": "34797c8932a1c0ae3abd092e29f569c90fe3c710c5b91f8bfc586e04087c34c9"
+    },
+    {
+      "path": "provenance/metadata/modules_help.txt",
+      "size_bytes": 1201,
+      "sha256": "498a01038a3de2408f5a3a83c2e33a183f545583c35848b9f7a6a7d4478339de"
+    },
+    {
+      "path": "provenance/metadata/dump_help.txt",
+      "size_bytes": 1460,
+      "sha256": "0299ca269f23adebfd8175736ce8b4631adfda85df874c90de31c096dcd4fb80"
+    },
+    {
+      "path": "provenance/metadata/info.txt",
+      "size_bytes": 248,
+      "sha256": "973c254d42b4615a9bce5895797e578a09340198212fd94dc265fff6a08f363d"
+    },
+    {
+      "path": "provenance/metadata/modules.json",
+      "size_bytes": 8798,
+      "sha256": "54770ad2499462b35c2a7b13155ee24c4bbf14eb8467cec9d037277be235edc7"
+    },
+    {
+      "path": "provenance/metadata/functions.json",
+      "size_bytes": 18364596,
+      "sha256": "197a340822c39eb8468aa5c3d9df16b85d6995b82748fd73d23e468a59e61525"
+    },
+    {
+      "path": "provenance/metadata/strings.json",
+      "size_bytes": 17337649,
+      "sha256": "3cad5bcae7a20450b8ec08d2df279a80b7429a0864630e0608608d5949c255e8"
+    },
+    {
+      "path": "provenance/metadata/cjs-modules.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "provenance/metadata/function-sources.json",
+      "size_bytes": 247508,
+      "sha256": "1e2d13db804cf12c578348e64de15952f2ca0acc95a2efe0214dcc3d3c8c2346"
+    },
+    {
+      "path": "provenance/source_logs/metadata_commands.log",
+      "size_bytes": 572,
+      "sha256": "c6c6aab00d1d6134b4e63204f895fc61f833c56ef09889a304ab73ad361579dc"
+    },
+    {
+      "path": "provenance/source_logs/modules.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "provenance/source_logs/functions.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "provenance/source_logs/strings.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "provenance/source_logs/cjs-modules.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "provenance/source_logs/function-sources.stderr",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "provenance/tools/hermes-decomp",
+      "size_bytes": 16731016,
+      "sha256": "168bba2e91943054baaaeb8c5bfb3addfbbe6ca9f75889432245a9e7f61bd706"
+    },
+    {
+      "path": "provenance/tools/hermes-mcp",
+      "size_bytes": 18682464,
+      "sha256": "63951cb07ad8a3973d404ec67ca5746e0d84dda43c1692b0c75f256551e449c9"
+    },
+    {
+      "path": "provenance/tools/hermes-decomp-v0.2.4-linux-arm64.tar.gz",
+      "size_bytes": 10507999,
+      "sha256": "09d70f25ae159a815c71d6ab29e0779af94b194606a7917c8a74485698298b45"
+    },
+    {
+      "path": "provenance/tools/executable.sha256",
+      "size_bytes": 130,
+      "sha256": "64b1590d77df0c3057a823be7677ed7f1107e225069dddd697f6ec8ec4d1ca2f"
+    }
+  ],
+  "apk_included": false
+}

@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-12-02T02:09:57.836264+00:00",
+  "command": [
+    "/home/ubuntu/tools/hermes-decomp-v0.2.4/extracted/hermes-decomp",
+    "decompile",
+    "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc",
+    "--modules",
+    "5249,7020,7121,8800,10029,10310,10981",
+    "-o",
+    "/home/ubuntu/HERMES_COMPLETE_RECOVERY/chunks/repair7_default.js"
+  ],
+  "input_sha256": "7c441b9aa2b0f8084754c4dcd267bec676f5dcef644ea4e53a4624275541c765",
+  "cache_sha256_before": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18",
+  "cache_size_before": 503732515,
+  "finished_utc": "2026-12-02T02:10:07.581290+00:00",
+  "elapsed_seconds": 9.231,
+  "exit_code": 0,
+  "peak_rss_kib": 2663256,
+  "peak_cgroup_current_bytes": 4304007168,
+  "output_bytes": 116321,
+  "output_sha256": "d4dd96fec0853214d8ee6d6bf36a7e8c3782438a02a7ca23e49d5bfab0a64f9a",
+  "stderr_bytes": 480,
+  "cache_sha256_after": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18",
+  "cache_size_after": 503732515
+}

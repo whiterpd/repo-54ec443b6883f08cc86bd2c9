@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-12-02T02:23:56.057205+00:00",
+  "archive_name": "HERMES_ONLY_VALIDATED.zip",
+  "apk_included": false,
+  "excluded_apk_sha256": "61b7a5d154e912ca853c7a6d872408e28ca4ba4d243ba8aeb5fa8826af02e853",
+  "included_input_files": [
+    "provenance/input/discord-index.android.bundle.hbc",
+    "provenance/input/discord-index.android.bundle.hbc.hdcache"
+  ],
+  "primary_source": "full/decompiled.js",
+  "module_coverage_audit": "audit/module_coverage_acorn.json",
+  "function_manifest": "audit/function_recovery_manifest.jsonl",
+  "file_count_excludes": [
+    "SHA256SUMS.txt",
+    "HERMES_ONLY_VALIDATED.zip",
+    "HERMES_ONLY_VALIDATED.zip.sha256"
+  ],
+  "validation": "SHA-256 verified for source HBC/cache/decompiler/release archive/full source; module and function audit counts reconciled"
+}

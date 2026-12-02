@@ -1,0 +1,4894 @@
+{
+  "started_utc": "2026-12-02T00:40:54.375231+00:00",
+  "method": "one persistent hermes-mcp stdio process, one load_file, repeated decompile_function calls",
+  "binary": "/home/ubuntu/tools/hermes-decomp-v0.2.4/extracted/hermes-mcp",
+  "binary_sha256": "63951cb07ad8a3973d404ec67ca5746e0d84dda43c1692b0c75f256551e449c9",
+  "input": "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc",
+  "input_sha256": "7c441b9aa2b0f8084754c4dcd267bec676f5dcef644ea4e53a4624275541c765",
+  "cache_before": {
+    "exists": true,
+    "size_bytes": 503732515,
+    "sha256": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+  },
+  "sample_count": 100,
+  "sample_categories": {
+    "large": 20,
+    "median-size": 20,
+    "random": 40,
+    "small": 20
+  },
+  "phases": [
+    {
+      "workers": 1,
+      "completed": 100,
+      "total": 100,
+      "elapsed_seconds": 343.748,
+      "functions_per_second": 0.2909,
+      "records": [
+        {
+          "function_id": 874,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000608,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_000874.js",
+          "output_bytes": 60,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 951,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000387,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_000951.js",
+          "output_bytes": 60,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1503,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000317,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001503.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1507,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00026,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001507.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1640,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000281,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001640.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1655,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000246,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001655.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1980,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000273,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001980.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1981,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00025,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001981.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1982,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000254,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001982.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1983,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000231,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001983.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1984,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000374,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_001984.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4400,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000594,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004400.js",
+          "output_bytes": 398,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4862,
+          "name": "",
+          "size": 140427,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 4.722038,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004862.js",
+          "output_bytes": 1026218,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4878,
+          "name": "",
+          "size": 255783,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 15.133209,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004878.js",
+          "output_bytes": 641478,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4896,
+          "name": "",
+          "size": 256289,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 15.133617,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004896.js",
+          "output_bytes": 660161,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4927,
+          "name": "",
+          "size": 77,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000706,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004927.js",
+          "output_bytes": 450,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4992,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000421,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004992.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4993,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000338,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004993.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4994,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000322,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004994.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4995,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000329,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004995.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4997,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000371,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004997.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4998,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000335,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004998.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4999,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000282,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_004999.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 5000,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00029,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_005000.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 5444,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000272,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_005444.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 6521,
+          "name": "",
+          "size": 330491,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 58.063705,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_006521.js",
+          "output_bytes": 985624,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 6730,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000823,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_006730.js",
+          "output_bytes": 354,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 7470,
+          "name": "",
+          "size": 155951,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 12.736014,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_007470.js",
+          "output_bytes": 456087,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9621,
+          "name": "",
+          "size": 142155,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 8.430824,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009621.js",
+          "output_bytes": 396131,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9624,
+          "name": "",
+          "size": 162567,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 10.367568,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009624.js",
+          "output_bytes": 474354,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9626,
+          "name": "",
+          "size": 132485,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 9.67326,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009626.js",
+          "output_bytes": 387493,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9627,
+          "name": "",
+          "size": 166873,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 15.140327,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009627.js",
+          "output_bytes": 491329,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9630,
+          "name": "",
+          "size": 152059,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 10.317063,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009630.js",
+          "output_bytes": 430236,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9633,
+          "name": "",
+          "size": 192323,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 17.235185,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009633.js",
+          "output_bytes": 553066,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9634,
+          "name": "",
+          "size": 138101,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 10.412427,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009634.js",
+          "output_bytes": 394562,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9636,
+          "name": "",
+          "size": 222377,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 22.972218,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009636.js",
+          "output_bytes": 658106,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9638,
+          "name": "",
+          "size": 151237,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 13.949848,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009638.js",
+          "output_bytes": 448414,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9639,
+          "name": "",
+          "size": 185773,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 20.208266,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009639.js",
+          "output_bytes": 552837,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9640,
+          "name": "",
+          "size": 148473,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 12.533694,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009640.js",
+          "output_bytes": 425056,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9641,
+          "name": "",
+          "size": 139047,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 10.100122,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009641.js",
+          "output_bytes": 399657,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9642,
+          "name": "",
+          "size": 424145,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 68.382402,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_009642.js",
+          "output_bytes": 1145982,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 13772,
+          "name": "",
+          "size": 131,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00254,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_013772.js",
+          "output_bytes": 458,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 14813,
+          "name": "",
+          "size": 101195,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 3.218021,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_014813.js",
+          "output_bytes": 262403,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 14835,
+          "name": "",
+          "size": 123783,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 4.813356,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_014835.js",
+          "output_bytes": 303930,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 16498,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000835,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_016498.js",
+          "output_bytes": 353,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 26874,
+          "name": "getSafeAreaInsets",
+          "size": 80,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000706,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_026874.js",
+          "output_bytes": 297,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 27254,
+          "name": "PerformanceMonitor",
+          "size": 121,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000789,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_027254.js",
+          "output_bytes": 398,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 27440,
+          "name": "",
+          "size": 205,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002351,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_027440.js",
+          "output_bytes": 995,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 32572,
+          "name": "handleAutoUpdaterQuitAndInstall",
+          "size": 282,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001733,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_032572.js",
+          "output_bytes": 1328,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 32688,
+          "name": "getTrueMember",
+          "size": 32,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000525,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_032688.js",
+          "output_bytes": 154,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 34262,
+          "name": "_isNativeReflectConstruct",
+          "size": 115,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001068,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_034262.js",
+          "output_bytes": 439,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 35514,
+          "name": "_handleReady",
+          "size": 303,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001976,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_035514.js",
+          "output_bytes": 1385,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 36558,
+          "name": "isCustomBackgroundOption",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000786,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_036558.js",
+          "output_bytes": 312,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 36722,
+          "name": "parseDaveProtocolVersion",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000701,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_036722.js",
+          "output_bytes": 328,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38512,
+          "name": "handleVoiceStateUpdates",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000541,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_038512.js",
+          "output_bytes": 242,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38568,
+          "name": "requestMember",
+          "size": 29,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000361,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_038568.js",
+          "output_bytes": 90,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38587,
+          "name": "isSettled",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000592,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_038587.js",
+          "output_bytes": 406,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38952,
+          "name": "GUILD_UPDATE",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00045,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_038952.js",
+          "output_bytes": 121,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39030,
+          "name": "GUILD_CREATE",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000537,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039030.js",
+          "output_bytes": 168,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39139,
+          "name": "getIfExists",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000585,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039139.js",
+          "output_bytes": 299,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39335,
+          "name": "handleRTCConnectionVideo",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000533,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039335.js",
+          "output_bytes": 261,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39336,
+          "name": "handleRTCConnectionPlatform",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000427,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039336.js",
+          "output_bytes": 264,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39337,
+          "name": "handleMediaEngineSetLocalVideoDisabled",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000509,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039337.js",
+          "output_bytes": 293,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39456,
+          "name": "isCallActive",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000626,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039456.js",
+          "output_bytes": 294,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39543,
+          "name": "handleGuildScheduledEventDelete",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000475,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039543.js",
+          "output_bytes": 221,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39605,
+          "name": "handleGuildScheduledEventUpdate",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000476,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039605.js",
+          "output_bytes": 346,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39760,
+          "name": "removeHistoryItem",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000456,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039760.js",
+          "output_bytes": 236,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39844,
+          "name": "handlePassiveUpdateV2",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000503,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039844.js",
+          "output_bytes": 246,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39908,
+          "name": "shouldRemoveSelfMention",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000646,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_039908.js",
+          "output_bytes": 356,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 40286,
+          "name": "handleEntitlementCreate",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000634,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_040286.js",
+          "output_bytes": 294,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 40307,
+          "name": "handleSocialLayerStorefrontEntriesLoadFailure",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000772,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_040307.js",
+          "output_bytes": 317,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41317,
+          "name": "appendTurnStep",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000533,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_041317.js",
+          "output_bytes": 209,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41692,
+          "name": "HeaderBackImage",
+          "size": 68,
+          "params": 1,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000478,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_041692.js",
+          "output_bytes": 176,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41697,
+          "name": "renderBackImage",
+          "size": 23,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000325,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_041697.js",
+          "output_bytes": 71,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 43270,
+          "name": "",
+          "size": 177,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000766,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_043270.js",
+          "output_bytes": 767,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 52427,
+          "name": "WidgetPreview",
+          "size": 325,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001749,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_052427.js",
+          "output_bytes": 1271,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 53195,
+          "name": "",
+          "size": 94,
+          "params": 5,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000687,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_053195.js",
+          "output_bytes": 359,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 57482,
+          "name": "subscribe",
+          "size": 51,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000479,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_057482.js",
+          "output_bytes": 169,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 63256,
+          "name": "undoContextSwitch",
+          "size": 66,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000447,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_063256.js",
+          "output_bytes": 222,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 68104,
+          "name": "",
+          "size": 22,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00038,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_068104.js",
+          "output_bytes": 73,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 69415,
+          "name": "useDescription",
+          "size": 61,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000535,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_069415.js",
+          "output_bytes": 139,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 72557,
+          "name": "useConjureContextSwitchRow",
+          "size": 787,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00548,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_072557.js",
+          "output_bytes": 3258,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 75723,
+          "name": "BlockedUserInGdmActionSheet",
+          "size": 1355,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00871,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_075723.js",
+          "output_bytes": 5807,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 77097,
+          "name": "",
+          "size": 66,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000748,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_077097.js",
+          "output_bytes": 203,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 86760,
+          "name": "",
+          "size": 51,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000471,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_086760.js",
+          "output_bytes": 152,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 87271,
+          "name": "",
+          "size": 114,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00073,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_087271.js",
+          "output_bytes": 514,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 90811,
+          "name": "",
+          "size": 348,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003363,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_090811.js",
+          "output_bytes": 1284,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 94256,
+          "name": "setOverrideNitroEligibilityForSocialLayerStorefront",
+          "size": 29,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000459,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_094256.js",
+          "output_bytes": 172,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 96608,
+          "name": "",
+          "size": 72,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000573,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_096608.js",
+          "output_bytes": 224,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 100500,
+          "name": "onCancel",
+          "size": 34,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000405,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_100500.js",
+          "output_bytes": 99,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 101430,
+          "name": "",
+          "size": 60,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000782,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_101430.js",
+          "output_bytes": 329,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 104199,
+          "name": "",
+          "size": 10,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00053,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_104199.js",
+          "output_bytes": 45,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 115410,
+          "name": "",
+          "size": 18,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000352,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_115410.js",
+          "output_bytes": 53,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 121275,
+          "name": "computeVariantConfig",
+          "size": 121,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001005,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_121275.js",
+          "output_bytes": 483,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 121553,
+          "name": "synchronizableUnpacker",
+          "size": 143,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000628,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_121553.js",
+          "output_bytes": 742,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 128010,
+          "name": "?anon_0_",
+          "size": 527,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.005202,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_128010.js",
+          "output_bytes": 2472,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 128032,
+          "name": "",
+          "size": 50,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000458,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_128032.js",
+          "output_bytes": 99,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 129893,
+          "name": "",
+          "size": 43,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000439,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_129893.js",
+          "output_bytes": 115,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 131237,
+          "name": "",
+          "size": 54,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000502,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_131237.js",
+          "output_bytes": 205,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 135290,
+          "name": "",
+          "size": 213,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "serial",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001265,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/serial/function_135290.js",
+          "output_bytes": 898,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        }
+      ],
+      "peak_rss_kib": 320000,
+      "peak_cgroup_bytes": 1984512000
+    },
+    {
+      "workers": 2,
+      "completed": 100,
+      "total": 100,
+      "elapsed_seconds": 354.46,
+      "functions_per_second": 0.2821,
+      "records": [
+        {
+          "function_id": 874,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000667,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_000874.js",
+          "output_bytes": 60,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 951,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000632,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_000951.js",
+          "output_bytes": 60,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1503,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000539,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001503.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1507,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00051,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001507.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1640,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000483,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001640.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1655,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000459,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001655.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1980,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000505,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001980.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1981,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000481,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001981.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1982,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000438,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001982.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1983,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000415,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001983.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1984,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000696,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_001984.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4400,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000674,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004400.js",
+          "output_bytes": 398,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4862,
+          "name": "",
+          "size": 140427,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 19.992361,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004862.js",
+          "output_bytes": 1026218,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4878,
+          "name": "",
+          "size": 255783,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 19.992338,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004878.js",
+          "output_bytes": 641478,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4896,
+          "name": "",
+          "size": 256289,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 15.141394,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004896.js",
+          "output_bytes": 660161,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4927,
+          "name": "",
+          "size": 77,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 15.141348,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004927.js",
+          "output_bytes": 450,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4992,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000785,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004992.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4993,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000743,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004993.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4994,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000545,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004994.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4995,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000516,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004995.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4997,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000591,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004997.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4998,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000567,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004998.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4999,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000491,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_004999.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 5000,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000461,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_005000.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 5444,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 64.096315,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_005444.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 6521,
+          "name": "",
+          "size": 330491,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 64.096289,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_006521.js",
+          "output_bytes": 985624,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 6730,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 12.624848,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_006730.js",
+          "output_bytes": 354,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 7470,
+          "name": "",
+          "size": 155951,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 12.624796,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_007470.js",
+          "output_bytes": 456087,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9621,
+          "name": "",
+          "size": 142155,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 19.005358,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009621.js",
+          "output_bytes": 396131,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9624,
+          "name": "",
+          "size": 162567,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 19.005311,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009624.js",
+          "output_bytes": 474354,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9626,
+          "name": "",
+          "size": 132485,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 25.650227,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009626.js",
+          "output_bytes": 387493,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9627,
+          "name": "",
+          "size": 166873,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 25.65018,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009627.js",
+          "output_bytes": 491329,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9630,
+          "name": "",
+          "size": 152059,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 28.271923,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009630.js",
+          "output_bytes": 430236,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9633,
+          "name": "",
+          "size": 192323,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 28.271878,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009633.js",
+          "output_bytes": 553066,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9634,
+          "name": "",
+          "size": 138101,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 35.444454,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009634.js",
+          "output_bytes": 394562,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9636,
+          "name": "",
+          "size": 222377,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 35.444406,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009636.js",
+          "output_bytes": 658106,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9638,
+          "name": "",
+          "size": 151237,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 34.823967,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009638.js",
+          "output_bytes": 448414,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9639,
+          "name": "",
+          "size": 185773,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 34.823919,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009639.js",
+          "output_bytes": 552837,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9640,
+          "name": "",
+          "size": 148473,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 22.085398,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009640.js",
+          "output_bytes": 425056,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9641,
+          "name": "",
+          "size": 139047,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 22.085353,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009641.js",
+          "output_bytes": 399657,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9642,
+          "name": "",
+          "size": 424145,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 69.122878,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_009642.js",
+          "output_bytes": 1145982,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 13772,
+          "name": "",
+          "size": 131,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 69.122839,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_013772.js",
+          "output_bytes": 458,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 14813,
+          "name": "",
+          "size": 101195,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 8.06764,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_014813.js",
+          "output_bytes": 262403,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 14835,
+          "name": "",
+          "size": 123783,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 8.067598,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_014835.js",
+          "output_bytes": 303930,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 16498,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001394,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_016498.js",
+          "output_bytes": 353,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 26874,
+          "name": "getSafeAreaInsets",
+          "size": 80,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001351,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_026874.js",
+          "output_bytes": 297,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 27254,
+          "name": "PerformanceMonitor",
+          "size": 121,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003105,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_027254.js",
+          "output_bytes": 398,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 27440,
+          "name": "",
+          "size": 205,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003069,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_027440.js",
+          "output_bytes": 995,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 32572,
+          "name": "handleAutoUpdaterQuitAndInstall",
+          "size": 282,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002255,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_032572.js",
+          "output_bytes": 1328,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 32688,
+          "name": "getTrueMember",
+          "size": 32,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002219,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_032688.js",
+          "output_bytes": 154,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 34262,
+          "name": "_isNativeReflectConstruct",
+          "size": 115,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002793,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_034262.js",
+          "output_bytes": 439,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 35514,
+          "name": "_handleReady",
+          "size": 303,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002757,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_035514.js",
+          "output_bytes": 1385,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 36558,
+          "name": "isCustomBackgroundOption",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001376,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_036558.js",
+          "output_bytes": 312,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 36722,
+          "name": "parseDaveProtocolVersion",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001341,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_036722.js",
+          "output_bytes": 328,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38512,
+          "name": "handleVoiceStateUpdates",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000886,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_038512.js",
+          "output_bytes": 242,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38568,
+          "name": "requestMember",
+          "size": 29,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000854,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_038568.js",
+          "output_bytes": 90,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38587,
+          "name": "isSettled",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001019,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_038587.js",
+          "output_bytes": 406,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38952,
+          "name": "GUILD_UPDATE",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000988,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_038952.js",
+          "output_bytes": 121,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39030,
+          "name": "GUILD_CREATE",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001155,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039030.js",
+          "output_bytes": 168,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39139,
+          "name": "getIfExists",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001125,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039139.js",
+          "output_bytes": 299,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39335,
+          "name": "handleRTCConnectionVideo",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000867,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039335.js",
+          "output_bytes": 261,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39336,
+          "name": "handleRTCConnectionPlatform",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000839,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039336.js",
+          "output_bytes": 264,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39337,
+          "name": "handleMediaEngineSetLocalVideoDisabled",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001146,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039337.js",
+          "output_bytes": 293,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39456,
+          "name": "isCallActive",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001115,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039456.js",
+          "output_bytes": 294,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39543,
+          "name": "handleGuildScheduledEventDelete",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000939,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039543.js",
+          "output_bytes": 221,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39605,
+          "name": "handleGuildScheduledEventUpdate",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000911,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039605.js",
+          "output_bytes": 346,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39760,
+          "name": "removeHistoryItem",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001002,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039760.js",
+          "output_bytes": 236,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39844,
+          "name": "handlePassiveUpdateV2",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000974,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039844.js",
+          "output_bytes": 246,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39908,
+          "name": "shouldRemoveSelfMention",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001295,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_039908.js",
+          "output_bytes": 356,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 40286,
+          "name": "handleEntitlementCreate",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001266,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_040286.js",
+          "output_bytes": 294,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 40307,
+          "name": "handleSocialLayerStorefrontEntriesLoadFailure",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001055,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_040307.js",
+          "output_bytes": 317,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41317,
+          "name": "appendTurnStep",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001027,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_041317.js",
+          "output_bytes": 209,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41692,
+          "name": "HeaderBackImage",
+          "size": 68,
+          "params": 1,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000756,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_041692.js",
+          "output_bytes": 176,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41697,
+          "name": "renderBackImage",
+          "size": 23,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000723,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_041697.js",
+          "output_bytes": 71,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 43270,
+          "name": "",
+          "size": 177,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00246,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_043270.js",
+          "output_bytes": 767,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 52427,
+          "name": "WidgetPreview",
+          "size": 325,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002432,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_052427.js",
+          "output_bytes": 1271,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 53195,
+          "name": "",
+          "size": 94,
+          "params": 5,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001072,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_053195.js",
+          "output_bytes": 359,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 57482,
+          "name": "subscribe",
+          "size": 51,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001043,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_057482.js",
+          "output_bytes": 169,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 63256,
+          "name": "undoContextSwitch",
+          "size": 66,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000676,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_063256.js",
+          "output_bytes": 222,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 68104,
+          "name": "",
+          "size": 22,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000649,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_068104.js",
+          "output_bytes": 73,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 69415,
+          "name": "useDescription",
+          "size": 61,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.005668,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_069415.js",
+          "output_bytes": 139,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 72557,
+          "name": "useConjureContextSwitchRow",
+          "size": 787,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.005643,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_072557.js",
+          "output_bytes": 3258,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 75723,
+          "name": "BlockedUserInGdmActionSheet",
+          "size": 1355,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.009307,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_075723.js",
+          "output_bytes": 5807,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 77097,
+          "name": "",
+          "size": 66,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.009276,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_077097.js",
+          "output_bytes": 203,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 86760,
+          "name": "",
+          "size": 51,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001131,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_086760.js",
+          "output_bytes": 152,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 87271,
+          "name": "",
+          "size": 114,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001097,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_087271.js",
+          "output_bytes": 514,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 90811,
+          "name": "",
+          "size": 348,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003804,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_090811.js",
+          "output_bytes": 1284,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 94256,
+          "name": "setOverrideNitroEligibilityForSocialLayerStorefront",
+          "size": 29,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003775,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_094256.js",
+          "output_bytes": 172,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 96608,
+          "name": "",
+          "size": 72,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000907,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_096608.js",
+          "output_bytes": 224,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 100500,
+          "name": "onCancel",
+          "size": 34,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000875,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_100500.js",
+          "output_bytes": 99,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 101430,
+          "name": "",
+          "size": 60,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00096,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_101430.js",
+          "output_bytes": 329,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 104199,
+          "name": "",
+          "size": 10,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00093,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_104199.js",
+          "output_bytes": 45,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 115410,
+          "name": "",
+          "size": 18,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001254,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_115410.js",
+          "output_bytes": 53,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 121275,
+          "name": "computeVariantConfig",
+          "size": 121,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001227,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_121275.js",
+          "output_bytes": 483,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 121553,
+          "name": "synchronizableUnpacker",
+          "size": 143,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.005898,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_121553.js",
+          "output_bytes": 742,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 128010,
+          "name": "?anon_0_",
+          "size": 527,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00587,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_128010.js",
+          "output_bytes": 2472,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 128032,
+          "name": "",
+          "size": 50,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000902,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_128032.js",
+          "output_bytes": 99,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 129893,
+          "name": "",
+          "size": 43,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000872,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_129893.js",
+          "output_bytes": 115,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 131237,
+          "name": "",
+          "size": 54,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001845,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_131237.js",
+          "output_bytes": 205,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 135290,
+          "name": "",
+          "size": 213,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_2",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001818,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_2/function_135290.js",
+          "output_bytes": 898,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        }
+      ],
+      "peak_rss_kib": 320000,
+      "peak_cgroup_bytes": 1984512000
+    },
+    {
+      "workers": 4,
+      "completed": 100,
+      "total": 100,
+      "elapsed_seconds": 351.832,
+      "functions_per_second": 0.2842,
+      "records": [
+        {
+          "function_id": 874,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00097,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_000874.js",
+          "output_bytes": 60,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 951,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000934,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_000951.js",
+          "output_bytes": 60,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1503,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000923,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001503.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1507,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000915,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001507.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1640,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000956,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001640.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1655,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000922,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001655.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1980,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000909,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001980.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1981,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.0009,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001981.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1982,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001047,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001982.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1983,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001016,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001983.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 1984,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001002,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_001984.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4400,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.000994,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004400.js",
+          "output_bytes": 398,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4862,
+          "name": "",
+          "size": 140427,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 36.149075,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004862.js",
+          "output_bytes": 1026218,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4878,
+          "name": "",
+          "size": 255783,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 36.14904,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004878.js",
+          "output_bytes": 641478,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4896,
+          "name": "",
+          "size": 256289,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 36.149028,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004896.js",
+          "output_bytes": 660161,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4927,
+          "name": "",
+          "size": 77,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 36.149019,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004927.js",
+          "output_bytes": 450,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4992,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001133,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004992.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4993,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001094,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004993.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4994,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001082,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004994.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4995,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001073,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004995.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4997,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001945,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004997.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4998,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001903,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004998.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 4999,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001892,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_004999.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 5000,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001883,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_005000.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 5444,
+          "name": "",
+          "size": 4,
+          "params": 8,
+          "categories": [
+            "small"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 75.594787,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_005444.js",
+          "output_bytes": 61,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 6521,
+          "name": "",
+          "size": 330491,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 75.59475,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_006521.js",
+          "output_bytes": 985624,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 6730,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 75.594735,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_006730.js",
+          "output_bytes": 354,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 7470,
+          "name": "",
+          "size": 155951,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 75.594725,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_007470.js",
+          "output_bytes": 456087,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9621,
+          "name": "",
+          "size": 142155,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 44.09095,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009621.js",
+          "output_bytes": 396131,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9624,
+          "name": "",
+          "size": 162567,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 44.090907,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009624.js",
+          "output_bytes": 474354,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9626,
+          "name": "",
+          "size": 132485,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 44.090895,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009626.js",
+          "output_bytes": 387493,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9627,
+          "name": "",
+          "size": 166873,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 44.090886,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009627.js",
+          "output_bytes": 491329,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9630,
+          "name": "",
+          "size": 152059,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 63.24812,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009630.js",
+          "output_bytes": 430236,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9633,
+          "name": "",
+          "size": 192323,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 63.248075,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009633.js",
+          "output_bytes": 553066,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9634,
+          "name": "",
+          "size": 138101,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 63.248058,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009634.js",
+          "output_bytes": 394562,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9636,
+          "name": "",
+          "size": 222377,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 63.248046,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009636.js",
+          "output_bytes": 658106,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9638,
+          "name": "",
+          "size": 151237,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 56.721868,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009638.js",
+          "output_bytes": 448414,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9639,
+          "name": "",
+          "size": 185773,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 56.721821,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009639.js",
+          "output_bytes": 552837,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9640,
+          "name": "",
+          "size": 148473,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 56.721807,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009640.js",
+          "output_bytes": 425056,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9641,
+          "name": "",
+          "size": 139047,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 56.721797,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009641.js",
+          "output_bytes": 399657,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 9642,
+          "name": "",
+          "size": 424145,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 75.891653,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_009642.js",
+          "output_bytes": 1145982,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 13772,
+          "name": "",
+          "size": 131,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 75.891599,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_013772.js",
+          "output_bytes": 458,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 14813,
+          "name": "",
+          "size": 101195,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 75.891587,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_014813.js",
+          "output_bytes": 262403,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 14835,
+          "name": "",
+          "size": 123783,
+          "params": 8,
+          "categories": [
+            "large"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 75.891578,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_014835.js",
+          "output_bytes": 303930,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 16498,
+          "name": "",
+          "size": 62,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.004171,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_016498.js",
+          "output_bytes": 353,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 26874,
+          "name": "getSafeAreaInsets",
+          "size": 80,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00413,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_026874.js",
+          "output_bytes": 297,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 27254,
+          "name": "PerformanceMonitor",
+          "size": 121,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.004118,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_027254.js",
+          "output_bytes": 398,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 27440,
+          "name": "",
+          "size": 205,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.004109,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_027440.js",
+          "output_bytes": 995,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 32572,
+          "name": "handleAutoUpdaterQuitAndInstall",
+          "size": 282,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.004813,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_032572.js",
+          "output_bytes": 1328,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 32688,
+          "name": "getTrueMember",
+          "size": 32,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.004772,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_032688.js",
+          "output_bytes": 154,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 34262,
+          "name": "_isNativeReflectConstruct",
+          "size": 115,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00476,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_034262.js",
+          "output_bytes": 439,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 35514,
+          "name": "_handleReady",
+          "size": 303,
+          "params": 8,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.004751,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_035514.js",
+          "output_bytes": 1385,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 36558,
+          "name": "isCustomBackgroundOption",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002124,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_036558.js",
+          "output_bytes": 312,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 36722,
+          "name": "parseDaveProtocolVersion",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00209,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_036722.js",
+          "output_bytes": 328,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38512,
+          "name": "handleVoiceStateUpdates",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002079,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_038512.js",
+          "output_bytes": 242,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38568,
+          "name": "requestMember",
+          "size": 29,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00207,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_038568.js",
+          "output_bytes": 90,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38587,
+          "name": "isSettled",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001953,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_038587.js",
+          "output_bytes": 406,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 38952,
+          "name": "GUILD_UPDATE",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001923,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_038952.js",
+          "output_bytes": 121,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39030,
+          "name": "GUILD_CREATE",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001912,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039030.js",
+          "output_bytes": 168,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39139,
+          "name": "getIfExists",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001903,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039139.js",
+          "output_bytes": 299,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39335,
+          "name": "handleRTCConnectionVideo",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001715,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039335.js",
+          "output_bytes": 261,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39336,
+          "name": "handleRTCConnectionPlatform",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001689,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039336.js",
+          "output_bytes": 264,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39337,
+          "name": "handleMediaEngineSetLocalVideoDisabled",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001679,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039337.js",
+          "output_bytes": 293,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39456,
+          "name": "isCallActive",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001671,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039456.js",
+          "output_bytes": 294,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39543,
+          "name": "handleGuildScheduledEventDelete",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001711,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039543.js",
+          "output_bytes": 221,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39605,
+          "name": "handleGuildScheduledEventUpdate",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001682,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039605.js",
+          "output_bytes": 346,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39760,
+          "name": "removeHistoryItem",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001672,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039760.js",
+          "output_bytes": 236,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39844,
+          "name": "handlePassiveUpdateV2",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001664,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039844.js",
+          "output_bytes": 246,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 39908,
+          "name": "shouldRemoveSelfMention",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002096,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_039908.js",
+          "output_bytes": 356,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 40286,
+          "name": "handleEntitlementCreate",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002063,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_040286.js",
+          "output_bytes": 294,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 40307,
+          "name": "handleSocialLayerStorefrontEntriesLoadFailure",
+          "size": 68,
+          "params": 2,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002053,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_040307.js",
+          "output_bytes": 317,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41317,
+          "name": "appendTurnStep",
+          "size": 68,
+          "params": 3,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002045,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_041317.js",
+          "output_bytes": 209,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41692,
+          "name": "HeaderBackImage",
+          "size": 68,
+          "params": 1,
+          "categories": [
+            "median-size"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003081,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_041692.js",
+          "output_bytes": 176,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 41697,
+          "name": "renderBackImage",
+          "size": 23,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00305,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_041697.js",
+          "output_bytes": 71,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 43270,
+          "name": "",
+          "size": 177,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00304,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_043270.js",
+          "output_bytes": 767,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 52427,
+          "name": "WidgetPreview",
+          "size": 325,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003031,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_052427.js",
+          "output_bytes": 1271,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 53195,
+          "name": "",
+          "size": 94,
+          "params": 5,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001609,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_053195.js",
+          "output_bytes": 359,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 57482,
+          "name": "subscribe",
+          "size": 51,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00158,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_057482.js",
+          "output_bytes": 169,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 63256,
+          "name": "undoContextSwitch",
+          "size": 66,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001569,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_063256.js",
+          "output_bytes": 222,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 68104,
+          "name": "",
+          "size": 22,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001561,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_068104.js",
+          "output_bytes": 73,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 69415,
+          "name": "useDescription",
+          "size": 61,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.014973,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_069415.js",
+          "output_bytes": 139,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 72557,
+          "name": "useConjureContextSwitchRow",
+          "size": 787,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.014943,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_072557.js",
+          "output_bytes": 3258,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 75723,
+          "name": "BlockedUserInGdmActionSheet",
+          "size": 1355,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.014932,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_075723.js",
+          "output_bytes": 5807,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 77097,
+          "name": "",
+          "size": 66,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.014924,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_077097.js",
+          "output_bytes": 203,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 86760,
+          "name": "",
+          "size": 51,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.005239,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_086760.js",
+          "output_bytes": 152,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 87271,
+          "name": "",
+          "size": 114,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.0052,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_087271.js",
+          "output_bytes": 514,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 90811,
+          "name": "",
+          "size": 348,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.005189,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_090811.js",
+          "output_bytes": 1284,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 94256,
+          "name": "setOverrideNitroEligibilityForSocialLayerStorefront",
+          "size": 29,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.005181,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_094256.js",
+          "output_bytes": 172,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 96608,
+          "name": "",
+          "size": 72,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.002008,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_096608.js",
+          "output_bytes": 224,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 100500,
+          "name": "onCancel",
+          "size": 34,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001971,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_100500.js",
+          "output_bytes": 99,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 101430,
+          "name": "",
+          "size": 60,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001961,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_101430.js",
+          "output_bytes": 329,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 104199,
+          "name": "",
+          "size": 10,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.001952,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_104199.js",
+          "output_bytes": 45,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 115410,
+          "name": "",
+          "size": 18,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00739,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_115410.js",
+          "output_bytes": 53,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 121275,
+          "name": "computeVariantConfig",
+          "size": 121,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.007315,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_121275.js",
+          "output_bytes": 483,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 121553,
+          "name": "synchronizableUnpacker",
+          "size": 143,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.007305,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_121553.js",
+          "output_bytes": 742,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 128010,
+          "name": "?anon_0_",
+          "size": 527,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.007296,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_128010.js",
+          "output_bytes": 2472,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 128032,
+          "name": "",
+          "size": 50,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003118,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_128032.js",
+          "output_bytes": 99,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 129893,
+          "name": "",
+          "size": 43,
+          "params": 3,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.00305,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_129893.js",
+          "output_bytes": 115,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 131237,
+          "name": "",
+          "size": 54,
+          "params": 1,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003034,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_131237.js",
+          "output_bytes": 205,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        },
+        {
+          "function_id": 135290,
+          "name": "",
+          "size": 213,
+          "params": 2,
+          "categories": [
+            "random"
+          ],
+          "phase": "workers_4",
+          "status": "NONEMPTY_SOURCE_OUTPUT",
+          "elapsed_seconds": 0.003026,
+          "output_path": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/mcp/workers_4/function_135290.js",
+          "output_bytes": 898,
+          "is_error": false,
+          "contains_placeholder_pattern": false
+        }
+      ],
+      "peak_rss_kib": 320000,
+      "peak_cgroup_bytes": 1984512000
+    }
+  ],
+  "initialize": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "protocolVersion": "2024-11-05",
+      "capabilities": {
+        "tools": {}
+      },
+      "serverInfo": {
+        "name": "rmcp",
+        "version": "2.1.0"
+      },
+      "instructions": "Hermes bytecode decompiler for React Native apps (HBC 40 to 99). Load a .hbc file with load_file, then use the decompile, disassemble, xref and module tools to analyze. Use decompile_function for quick single function output, or decompile_function_full and decompile_module for full quality analysis with IPA naming and ESM imports and exports. For structural inspection use dump_table (kinds cjs-modules, regexp, obj-shapes, function-sources, string-kinds, sections, big-int, array-buffer), callgraph (caller to callee edges, optional DOT), and function_info (per function metadata banner)."
+    }
+  },
+  "load_file": {
+    "elapsed_seconds": 0.083,
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Loaded: /home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc\nVersion: 98\nFunctions: 142021\nStrings: 235578"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "peak_rss_kib_so_far": 7664,
+    "peak_cgroup_bytes_so_far": 1735409664
+  },
+  "finished_utc": "2026-12-02T00:58:24.602355+00:00",
+  "cache_after": {
+    "exists": true,
+    "size_bytes": 503732515,
+    "sha256": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+  }
+}

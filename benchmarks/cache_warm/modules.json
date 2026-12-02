@@ -1,0 +1,505 @@
+{
+  "modules": [
+    {
+      "dependencies": [
+        1,
+        15,
+        15449,
+        16,
+        9,
+        1241,
+        15643,
+        15644,
+        17,
+        15646,
+        19410,
+        20219,
+        20220,
+        20221,
+        20222,
+        20223,
+        20225,
+        20226,
+        20227,
+        20228,
+        20229,
+        20230,
+        20231,
+        20232,
+        2
+      ],
+      "exports": {},
+      "function_id": 1,
+      "module_id": 0,
+      "name": "Discord"
+    },
+    {
+      "dependencies": [
+        2,
+        3,
+        9,
+        2
+      ],
+      "exports": {},
+      "function_id": 2,
+      "module_id": 1,
+      "name": "logAppStart"
+    },
+    {
+      "dependencies": [],
+      "exports": {
+        "clear": 20279,
+        "fileFinishedImporting": 20281,
+        "size": 20280
+      },
+      "function_id": 3,
+      "module_id": 2,
+      "name": null
+    },
+    {
+      "dependencies": [
+        4,
+        7,
+        2
+      ],
+      "exports": {},
+      "function_id": 4,
+      "module_id": 3,
+      "name": "Logger"
+    },
+    {
+      "dependencies": [
+        5,
+        6,
+        2
+      ],
+      "exports": {
+        "defaultLogFn": 20287,
+        "setLogFn": 20285,
+        "setNativeLogFn": 20286
+      },
+      "function_id": 5,
+      "module_id": 4,
+      "name": "logger/Logger"
+    },
+    {
+      "dependencies": [],
+      "exports": {},
+      "function_id": 6,
+      "module_id": 5,
+      "name": "_asyncToGenerator"
+    },
+    {
+      "dependencies": [
+        2
+      ],
+      "exports": {
+        "checkLogForPII": 20292
+      },
+      "function_id": 7,
+      "module_id": 6,
+      "name": "LoggerPIIRestrictedObjects"
+    },
+    {
+      "dependencies": [
+        8,
+        2
+      ],
+      "exports": {
+        "clear": 20294,
+        "getAllForDebugPanel": 20296,
+        "report": 20293,
+        "stringify": 20295
+      },
+      "function_id": 8,
+      "module_id": 7,
+      "name": "LogAggregator"
+    },
+    {
+      "dependencies": [],
+      "exports": {},
+      "function_id": 9,
+      "module_id": 8,
+      "name": "Deque"
+    },
+    {
+      "dependencies": [
+        5,
+        10,
+        2,
+        11,
+        12,
+        2
+      ],
+      "exports": {},
+      "function_id": 10,
+      "module_id": 9,
+      "name": "TTITracker"
+    },
+    {
+      "dependencies": [
+        5,
+        2
+      ],
+      "exports": {},
+      "function_id": 11,
+      "module_id": 10,
+      "name": "AppStartPerformance"
+    },
+    {
+      "dependencies": [
+        12,
+        13,
+        2
+      ],
+      "exports": {},
+      "function_id": 12,
+      "module_id": 11,
+      "name": "SnowflakeUtils"
+    },
+    {
+      "dependencies": [],
+      "exports": {},
+      "function_id": 13,
+      "module_id": 12,
+      "name": null
+    },
+    {
+      "dependencies": [
+        14,
+        2
+      ],
+      "exports": {
+        "age": 20401,
+        "atNextMillisecond": 20400,
+        "atPreviousMillisecond": 20399,
+        "compare": 20402,
+        "fromTimestamp": 20395,
+        "fromTimestampWithSequence": 20398,
+        "getNonTimestampBits": 20396,
+        "isProbablyAValidSnowflake": 20403,
+        "setNonTimestampBits": 20397
+      },
+      "function_id": 14,
+      "module_id": 13,
+      "name": "utils/SnowflakeUtils"
+    },
+    {
+      "dependencies": [],
+      "exports": {},
+      "function_id": 15,
+      "module_id": 14,
+      "name": null
+    },
+    {
+      "dependencies": [
+        16,
+        17,
+        499,
+        3,
+        500,
+        1263,
+        8453,
+        14941,
+        15446,
+        8351,
+        14923,
+        14910,
+        10,
+        9,
+        2
+      ],
+      "exports": {
+        "closeFastConnectSocket": 20410,
+        "createFastConnectSocket": 20409,
+        "getLastFastConnectIdentifyUserId": 20411,
+        "identifyWebSocket": 20412
+      },
+      "function_id": 16,
+      "module_id": 15,
+      "name": "fast_connect"
+    },
+    {
+      "dependencies": [
+        2
+      ],
+      "exports": {},
+      "function_id": 17,
+      "module_id": 16,
+      "name": "checkEnv"
+    },
+    {
+      "dependencies": [
+        18,
+        290,
+        302,
+        89,
+        311,
+        328,
+        338,
+        339,
+        341,
+        344,
+        346,
+        299,
+        112,
+        414,
+        165,
+        23,
+        416,
+        419,
+        349,
+        406,
+        304,
+        420,
+        298,
+        111,
+        423,
+        424,
+        428,
+        291,
+        429,
+        430,
+        108,
+        431,
+        432,
+        433,
+        437,
+        438,
+        440,
+        441,
+        443,
+        445,
+        442,
+        447,
+        450,
+        231,
+        397,
+        453,
+        244,
+        456,
+        247,
+        460,
+        113,
+        463,
+        92,
+        465,
+        466,
+        467,
+        88,
+        468,
+        364,
+        114,
+        411,
+        469,
+        343,
+        342,
+        470,
+        473,
+        238,
+        65,
+        232,
+        209,
+        31,
+        208,
+        474,
+        476,
+        87,
+        273,
+        52,
+        479,
+        50,
+        236,
+        464,
+        482,
+        253,
+        483,
+        485,
+        254,
+        46,
+        488,
+        30,
+        68,
+        491,
+        492,
+        493,
+        494,
+        301,
+        340,
+        495,
+        496
+      ],
+      "exports": {},
+      "function_id": 18,
+      "module_id": 17,
+      "name": "react-native"
+    },
+    {
+      "dependencies": [
+        19,
+        21,
+        23,
+        108,
+        254
+      ],
+      "exports": {},
+      "function_id": 19,
+      "module_id": 18,
+      "name": "ActivityIndicator"
+    },
+    {
+      "dependencies": [
+        20
+      ],
+      "exports": {},
+      "function_id": 20,
+      "module_id": 19,
+      "name": "react"
+    },
+    {
+      "dependencies": [],
+      "exports": {
+        "cache": 20533,
+        "cacheSignal": 20534,
+        "cloneElement": 20535,
+        "createContext": 20536,
+        "createElement": 20537,
+        "createRef": 20538,
+        "forwardRef": 20539,
+        "isValidElement": 20517,
+        "lazy": 20540,
+        "memo": 20541,
+        "startTransition": 20542,
+        "unstable_useCacheRefresh": 20543,
+        "use": 20544,
+        "useActionState": 20545,
+        "useCallback": 20546,
+        "useContext": 20547,
+        "useDebugValue": 20548,
+        "useDeferredValue": 20549,
+        "useEffect": 20550,
+        "useEffectEvent": 20551,
+        "useId": 20552,
+        "useImperativeHandle": 20553,
+        "useInsertionEffect": 20554,
+        "useLayoutEffect": 20555,
+        "useMemo": 20556,
+        "useOptimistic": 20557,
+        "useReducer": 20558,
+        "useRef": 20559,
+        "useState": 20560,
+        "useSyncExternalStore": 20561,
+        "useTransition": 20562
+      },
+      "function_id": 21,
+      "module_id": 20,
+      "name": "react"
+    },
+    {
+      "dependencies": [
+        22
+      ],
+      "exports": {},
+      "function_id": 22,
+      "module_id": 21,
+      "name": "Fragment"
+    },
+    {
+      "dependencies": [],
+      "exports": {
+        "jsx": 20563,
+        "jsxs": 20563
+      },
+      "function_id": 23,
+      "module_id": 22,
+      "name": null
+    },
+    {
+      "dependencies": [
+        21,
+        19,
+        24
+      ],
+      "exports": {
+        "default": 20564
+      },
+      "function_id": 24,
+      "module_id": 23,
+      "name": "ProgressBarAndroid"
+    },
+    {
+      "dependencies": [
+        25
+      ],
+      "exports": {},
+      "function_id": 25,
+      "module_id": 24,
+      "name": null
+    },
+    {
+      "dependencies": [
+        26,
+        65
+      ],
+      "exports": {},
+      "function_id": 26,
+      "module_id": 25,
+      "name": null
+    },
+    {
+      "dependencies": [
+        27,
+        50,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "exports": {},
+      "function_id": 27,
+      "module_id": 26,
+      "name": null
+    },
+    {
+      "dependencies": [
+        28
+      ],
+      "exports": {},
+      "function_id": 28,
+      "module_id": 27,
+      "name": "javaScriptFlagGetter"
+    },
+    {
+      "dependencies": [
+        29
+      ],
+      "exports": {
+        "createJavaScriptFlagGetter": 20566,
+        "createNativeFlagGetter": 20567,
+        "dangerouslyResetForTesting": 20570,
+        "getOverrides": 20568,
+        "setOverrides": 20569
+      },
+      "function_id": 29,
+      "module_id": 28,
+      "name": "dangerouslyResetForTesting"
+    },
+    {
+      "dependencies": [
+        30
+      ],
+      "exports": {},
+      "function_id": 30,
+      "module_id": 29,
+      "name": "NativeReactNativeFeatureFlagsCxx"
+    }
+  ],
+  "total": 20233
+}

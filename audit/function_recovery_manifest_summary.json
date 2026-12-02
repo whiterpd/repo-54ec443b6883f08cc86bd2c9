@@ -1,0 +1,76 @@
+{
+  "generated_utc": "2026-12-02T02:15:07.961171+00:00",
+  "source_inventory": "/home/ubuntu/HERMES_ONLY/metadata/functions.json",
+  "function_inventory_count": 142021,
+  "function_inventory_unique_id_count": 142021,
+  "function_source_metadata_record_count": 2645,
+  "function_source_metadata_unique_function_count": 2645,
+  "module_count": 20233,
+  "module_root_function_id_unique_count": 20233,
+  "module_root_function_ids_individually_sampled": 45,
+  "module_root_function_ids_associated_but_body_not_isolated": 20188,
+  "mcp_sample_unique_function_ids": 100,
+  "mcp_sample_syntax_valid_function_ids": 100,
+  "mcp_sample_nonempty_function_ids": 100,
+  "manifest_status_counts": {
+    "total_function_inventory_entries": 142021,
+    "individual_mcp_sample_syntax_valid": 100,
+    "module_root_associated_only": 20188,
+    "not_individually_attributed": 121733,
+    "with_debug_source_metadata": 2645,
+    "multi_module_root_associations": 0
+  },
+  "module_audit": {
+    "expected_module_count": 20233,
+    "rendered_module_marker_count": 20233,
+    "unique_rendered_module_ids": 20233,
+    "duplicate_module_markers": 0,
+    "missing_module_ids": [],
+    "syntax_valid_modules": 20226,
+    "syntax_invalid_modules": 7,
+    "syntax_valid_percentage": 99.96540305441606,
+    "exact_placeholder_body_count": 0,
+    "ast_function_node_count": 138252,
+    "hbc_function_inventory_count": 142021
+  },
+  "function_id_mapping_limit": "AST function-node count from the combined module source is not an ID-to-body mapping. The manifest therefore claims direct per-ID source recovery only for syntax-validated persistent-MCP benchmark outputs; module-root links remain module-level associations.",
+  "mcp_benchmark_phases": [
+    {
+      "workers": 1,
+      "completed": 100,
+      "total": 100,
+      "elapsed_seconds": 343.748,
+      "functions_per_second": 0.2909,
+      "peak_rss_kib": 320000,
+      "peak_cgroup_bytes": 1984512000,
+      "record_median_seconds": 0.000608,
+      "record_p95_seconds": 15.140327
+    },
+    {
+      "workers": 2,
+      "completed": 100,
+      "total": 100,
+      "elapsed_seconds": 354.46,
+      "functions_per_second": 0.2821,
+      "peak_rss_kib": 320000,
+      "peak_cgroup_bytes": 1984512000,
+      "record_median_seconds": 0.001227,
+      "record_p95_seconds": 35.444406
+    },
+    {
+      "workers": 4,
+      "completed": 100,
+      "total": 100,
+      "elapsed_seconds": 351.832,
+      "functions_per_second": 0.2842,
+      "peak_rss_kib": 320000,
+      "peak_cgroup_bytes": 1984512000,
+      "record_median_seconds": 0.003034,
+      "record_p95_seconds": 75.59475
+    }
+  ],
+  "individual_function_manifest": "audit/function_recovery_manifest.jsonl",
+  "module_dependency_graph": "audit/module_dependency_graph.json",
+  "closure_graph_status": "NOT_RECONSTRUCTED",
+  "closure_graph_reason": "No complete verified function-closure edge inventory was generated. Metro module dependencies are reported separately and are not treated as closure relationships."
+}

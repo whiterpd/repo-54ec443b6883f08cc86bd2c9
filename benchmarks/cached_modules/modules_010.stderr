@@ -1,0 +1,9 @@
+hermes-decomp: decompiling /home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc …
+  • parsed: HBC v98, 142021 functions, 44.48 MiB
+[DEBUG hbc_decomp::pipeline::cache] [cache] snapshot decoded in 4.84s
+[DEBUG hbc_decomp::pipeline::cache] [cache] hit: /home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc.hdcache
+  • cache hit: /home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc.hdcache (skipping analysis)
+  • codegen (render modules)…
+  • codegen (render modules): 2108 lines, 20233 modules (0.2s)
+Wrote /home/ubuntu/HERMES_COMPLETE_RECOVERY/benchmarks/cached_modules/modules_010.js (2108 lines, 95.5 KiB)
+hermes-decomp: finished in 8.8s

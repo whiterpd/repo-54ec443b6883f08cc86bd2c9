@@ -1,0 +1,22 @@
+List all Metro modules in the bundle
+
+[1m[4mUsage:[0m [1mhermes-decomp modules[0m [OPTIONS] <INPUT>
+
+[1m[4mArguments:[0m
+  <INPUT>  Path to the .hbc file or .bundle
+
+[1m[4mOptions:[0m
+      [1m--format-version[0m <FORMAT_VERSION>
+          Override the detected HBC bytecode version
+      [1m--log[0m <LOG>
+          Enable log tracing. Accepts an env_logger filter spec, e.g. `--log debug`, `--log trace`, or per-target `--log modname=trace,require=trace,closure=debug`. Overrides the RUST_LOG environment variable when set. Useful targets: `modname` (module naming decisions), `require` (require call resolution), `closure` (closure slot naming), and `pipeline` (stage timings)
+      [1m--layout[0m <LAYOUT>
+          File header layout (auto-detected by default) [default: auto] [possible values: auto, legacy, modern]
+      [1m--function-layout[0m <FUNCTION_LAYOUT>
+          Per-function header layout (auto-detected by default) [default: auto] [possible values: auto, legacy16, modern12]
+      [1m--limit[0m <LIMIT>
+          Show only the first N modules
+      [1m--json[0m
+          Emit JSON instead of the text report
+  [1m-h[0m, [1m--help[0m
+          Print help

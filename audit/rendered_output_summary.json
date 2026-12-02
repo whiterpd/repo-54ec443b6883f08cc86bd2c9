@@ -1,0 +1,13 @@
+{
+  "expected_module_count": 20233,
+  "rendered_module_marker_count": 20233,
+  "unique_rendered_modules": 20233,
+  "duplicate_markers": 0,
+  "missing_module_count": 0,
+  "missing_module_ids_sample": [],
+  "unexpected_module_ids_sample": [],
+  "exact_placeholder_body_count": 0,
+  "placeholder_examples": [],
+  "function_keyword_tokens_approx": 59007,
+  "arrow_tokens_approx": 45654
+}

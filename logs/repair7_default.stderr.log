@@ -1,0 +1,7 @@
+hermes-decomp: decompiling /home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc …
+  • parsed: HBC v98, 142021 functions, 44.48 MiB
+  • cache hit: /home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc.hdcache (skipping analysis)
+  • codegen (render modules)…
+  • codegen (render modules): 3507 lines, 20233 modules (0.1s)
+Wrote /home/ubuntu/HERMES_COMPLETE_RECOVERY/chunks/repair7_default.js (3507 lines, 113.6 KiB)
+hermes-decomp: finished in 9.1s

@@ -1,0 +1,12 @@
+Hermes Bytecode Info
+  Version: 98
+  Layout: Modern
+  Function header layout: Modern12
+  Functions: 142021
+  Strings: 235578
+  Identifiers: 137518
+  RegExp: 1750
+  CJS Modules: 0
+  BigInt: 25
+  Function sources: 2645
+  Instruction offset: 11765320

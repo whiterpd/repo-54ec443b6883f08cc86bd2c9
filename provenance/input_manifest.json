@@ -1,0 +1,13 @@
+{
+  "apk_path": "/home/ubuntu/upload/Discord(1).apk",
+  "apk_size_bytes": 93380295,
+  "apk_sha256": "61b7a5d154e912ca853c7a6d872408e28ca4ba4d243ba8aeb5fa8826af02e853",
+  "embedded_entry": "assets/index.android.bundle",
+  "hbc_path": "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc",
+  "hbc_size_bytes": 46642880,
+  "hbc_sha256": "7c441b9aa2b0f8084754c4dcd267bec676f5dcef644ea4e53a4624275541c765",
+  "extraction_method": "Read-only extraction of the single APK ZIP entry using unzip -p; APK unchanged",
+  "observed_at_utc": "2026-12-01T23:35:34.372072+00:00",
+  "bytecode_version": 98,
+  "metadata": null
+}

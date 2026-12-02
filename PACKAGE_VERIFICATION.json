@@ -1,0 +1,20 @@
+{
+  "status": "verified",
+  "package_root": "/home/ubuntu/HERMES_COMPLETE_RECOVERY",
+  "archive": "/home/ubuntu/HERMES_COMPLETE_RECOVERY/HERMES_ONLY_VALIDATED.zip",
+  "archive_size_bytes": 176261478,
+  "archive_sha256": "409cf896ab33a799bf9641049b6e081b61c0fdb0faefa6cf85f235c33a8aaf39",
+  "archive_member_count": 432,
+  "archive_contains_apk": false,
+  "checksum_manifest_entries": 403,
+  "checksums_verified": true,
+  "official_archive_sha256": "09d70f25ae159a815c71d6ab29e0779af94b194606a7917c8a74485698298b45",
+  "apk_sha256_unchanged_but_excluded": "61b7a5d154e912ca853c7a6d872408e28ca4ba4d243ba8aeb5fa8826af02e853",
+  "source_sha256": "3c9334790f4ce5daca5ba9d5386f7a9f8f7d924e4c240b824facb0e5812757b8",
+  "module_count": 20233,
+  "syntax_valid_modules": 20226,
+  "syntax_invalid_modules": 7,
+  "function_inventory_count": 142021,
+  "individually_validated_function_sample_count": 100,
+  "cache_sha256": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+}

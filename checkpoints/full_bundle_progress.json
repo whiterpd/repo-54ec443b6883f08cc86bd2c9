@@ -1,0 +1,133 @@
+{
+  "started_utc": "2026-12-02T01:00:25.303942+00:00",
+  "command": [
+    "/home/ubuntu/tools/hermes-decomp-v0.2.4/extracted/hermes-decomp",
+    "decompile",
+    "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc",
+    "-o",
+    "/home/ubuntu/HERMES_COMPLETE_RECOVERY/full/decompiled.js",
+    "--log",
+    "debug"
+  ],
+  "input_sha256": "7c441b9aa2b0f8084754c4dcd267bec676f5dcef644ea4e53a4624275541c765",
+  "binary_sha256": "168bba2e91943054baaaeb8c5bfb3addfbbe6ca9f75889432245a9e7f61bd706",
+  "cache_before": {
+    "path": "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc.hdcache",
+    "size_bytes": 503732515,
+    "sha256": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+  },
+  "cgroup_limit_configured": "max",
+  "soft_cgroup_guard_bytes": 5153960755,
+  "termination_reason": "successful_exit",
+  "exit_code": 0,
+  "peak_process_rss_kib": 2866500,
+  "peak_cgroup_current_bytes": 4437372928,
+  "progress_samples": [
+    {
+      "elapsed_seconds": 0.0,
+      "rss_kib": 328,
+      "cgroup_current_bytes": 1765765120,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 15.0,
+      "rss_kib": 2692940,
+      "cgroup_current_bytes": 4370677760,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 30.0,
+      "rss_kib": 2719120,
+      "cgroup_current_bytes": 4132737024,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 45.0,
+      "rss_kib": 2721060,
+      "cgroup_current_bytes": 4010602496,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 60.1,
+      "rss_kib": 2733348,
+      "cgroup_current_bytes": 4018405376,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 75.1,
+      "rss_kib": 2742620,
+      "cgroup_current_bytes": 4028309504,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 90.1,
+      "rss_kib": 2750812,
+      "cgroup_current_bytes": 4036677632,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 105.1,
+      "rss_kib": 2761052,
+      "cgroup_current_bytes": 4061863936,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 120.1,
+      "rss_kib": 2789924,
+      "cgroup_current_bytes": 4060196864,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 135.1,
+      "rss_kib": 2787120,
+      "cgroup_current_bytes": 4057612288,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 150.1,
+      "rss_kib": 2797360,
+      "cgroup_current_bytes": 4068421632,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 165.2,
+      "rss_kib": 2805552,
+      "cgroup_current_bytes": 4076703744,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 180.2,
+      "rss_kib": 2813744,
+      "cgroup_current_bytes": 4085362688,
+      "output_bytes": 0
+    },
+    {
+      "elapsed_seconds": 195.2,
+      "rss_kib": 2821936,
+      "cgroup_current_bytes": 4094525440,
+      "output_bytes": 0
+    }
+  ],
+  "pid": 5776,
+  "latest_sample": {
+    "elapsed_seconds": 198.7,
+    "rss_kib": null,
+    "cgroup_current_bytes": 1577693184,
+    "output_bytes": 137986771
+  },
+  "updated_utc": "2026-12-02T01:03:40.577985+00:00",
+  "finished_utc": "2026-12-02T01:03:44.582965+00:00",
+  "elapsed_seconds": 199.187,
+  "output_exists": true,
+  "output_size_bytes": 137986771,
+  "output_sha256": "3c9334790f4ce5daca5ba9d5386f7a9f8f7d924e4c240b824facb0e5812757b8",
+  "cache_after": {
+    "path": "/home/ubuntu/HERMES_ONLY/input/discord-index.android.bundle.hbc.hdcache",
+    "size_bytes": 503732515,
+    "sha256": "ce1c2d8af3df26bc8a941e0b8a6434c803267d632c8c370908ddf67b2d445e18"
+  },
+  "stderr_size_bytes": 2043107,
+  "stdout_size_bytes": 0,
+  "output_prefix": "// === Module 2: ? ===\n\n// Module 2\nconst set = new Set();\n\nexport function clear() {\n  set.clear();\n}\nexport function size() {\n  return set.size;\n}\nexport function fileFinishedImporting(arg0) {\n  set.add(arg0);\n}\n// === Module 5: _asyncToGenerator ===\n\n//",
+  "readable_utf8": true
+}

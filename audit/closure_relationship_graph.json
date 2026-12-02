@@ -1,0 +1,9 @@
+{
+  "generated_utc": "2026-12-02T02:15:07.962108+00:00",
+  "status": "NOT_RECONSTRUCTED",
+  "node_count": null,
+  "edge_count": null,
+  "nodes": null,
+  "edges": null,
+  "reason": "The available function inventory and module-level renderer output do not establish a complete function-closure graph. No edges are inferred from module dependencies. See audit/module_dependency_graph.json for the distinct Metro module graph."
+}
